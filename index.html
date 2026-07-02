@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Коллекционерши — Юмористический портал</title>
+  <meta name="description" content="Юмористический портал про коллекционерш мужчин — анекдоты, смешные истории, карикатуры и тесты.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">💅 Коллекционерши</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Главная</a></li>
+        <li><a href="#anekdoty">Анекдоты</a></li>
+        <li><a href="#istorii">Истории</a></li>
+        <li><a href="#tipy">Типы</a></li>
+        <li><a href="#test">Тест</a></li>
+        <li><a href="#galereya">Галерея</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Герой-секция -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <h1 class="hero-title">Коллекционерши<br><span>мужчин</span></h1>
+      <p class="hero-subtitle">Юмористический портал для тех, кто понимает 😏</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" id="counterJokes">0</span>
+          <span class="stat-label">анекдотов</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="counterStories">0</span>
+          <span class="stat-label">историй</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" id="counterTypes">0</span>
+          <span class="stat-label">типов</span>
+        </div>
+      </div>
+      <a href="#anekdoty" class="btn btn-primary">Посмеяться 😂</a>
+    </div>
+    <div class="scroll-indicator">
+      <span>↓</span>
+    </div>
+  </section>
+
+  <!-- Анекдоты -->
+  <section class="section anekdoty" id="anekdoty">
+    <div class="container">
+      <h2 class="section-title">😂 Анекдоты</h2>
+      <p class="section-subtitle">Лучшие анекдоты про коллекционерш</p>
+
+      <div class="jokes-grid" id="jokesGrid">
+        <!-- Заполняется из JS -->
+      </div>
+
+      <button class="btn btn-secondary" id="moreJokesBtn">Ещё анекдоты! 🔄</button>
+    </div>
+  </section>
+
+  <!-- Смешные истории -->
+  <section class="section stories" id="istorii">
+    <div class="container">
+      <h2 class="section-title">📖 Смешные истории</h2>
+      <p class="section-subtitle">Реальные (и не очень) случаи из жизни</p>
+
+      <div class="stories-list" id="storiesList">
+        <!-- Заполняется из JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Типы коллекционерш -->
+  <section class="section types" id="tipy">
+    <div class="container">
+      <h2 class="section-title">🏷️ Типы коллекционерш</h2>
+      <p class="section-subtitle">Узнай свою подругу!</p>
+
+      <div class="types-grid" id="typesGrid">
+        <!-- Заполняется из JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Тест -->
+  <section class="section test-section" id="test">
+    <div class="container">
+      <h2 class="section-title">📝 Тест: Она коллекционерша?</h2>
+      <p class="section-subtitle">Пройди тест и узнай правду!</p>
+
+      <div class="test-container" id="testContainer">
+        <div class="test-progress">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div id="testContent">
+          <!-- Заполняется из JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Галерея мемов -->
+  <section class="section gallery" id="galereya">
+    <div class="container">
+      <h2 class="section-title">🎨 Галерея позора</h2>
+      <p class="section-subtitle">Карикатуры и мемы</p>
+
+      <div class="memes-grid" id="memesGrid">
+        <!-- Заполняется из JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Цитата дня -->
+  <section class="section quote-section">
+    <div class="container">
+      <div class="quote-card" id="quoteCard">
+        <div class="quote-icon">💬</div>
+        <blockquote id="dailyQuote"></blockquote>
+        <button class="btn btn-small" id="newQuoteBtn">Другая цитата</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-logo">💅 Коллекционерши</p>
+        <p class="footer-text">Юмористический проект. Все совпадения случайны. Любые обиды — ваши проблемы 😘</p>
+        <p class="footer-copy">&copy; 2025 Коллекционерши.ру — Все права защищены (шутка, забирайте)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
